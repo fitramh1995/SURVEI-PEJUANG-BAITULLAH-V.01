@@ -1,0 +1,6 @@
+{
+  "name": "Survei Baitullah — Pejuang Baitullah",
+  "description": "Aplikasi survei lapangan dan CRM pemetaan impian, minat, dan kesiapan umroh masyarakat bersama Pejuang Baitullah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
